@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Web Max — Criação de Sites e Serviços Digitais</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-color: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0,0,0,0.8);
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+    header h1 {
+      font-size: 1.8em;
+      color: #0ff;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #0ff;
+      text-shadow: 0 0 10px #0ff;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      background: linear-gradient(180deg, #000, #111);
+    }
+    .hero h2 {
+      font-size: 3em;
+      color: #fff;
+    }
+    .hero h2 span {
+      color: #0ff;
+      text-shadow: 0 0 20px #0ff;
+    }
+    .hero p {
+      margin: 20px 0;
+      font-size: 1.2em;
+      color: #ccc;
+      max-width: 600px;
+    }
+    .btn {
+      background: #0ff;
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      box-shadow: 0 0 20px #0ff;
+      transform: scale(1.05);
+    }
+
+    /* Serviços */
+    .servicos {
+      padding: 100px 50px;
+      text-align: center;
+      background: #0a0a0a;
+    }
+    .servicos h2 {
+      font-size: 2.5em;
+      color: #0ff;
+      margin-bottom: 50px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #111;
+      padding: 30px;
+      border-radius: 15px;
+      transition: 0.4s;
+      border: 1px solid #0ff3;
+    }
+    .card:hover {
+      box-shadow: 0 0 25px #0ff;
+      transform: translateY(-10px);
+    }
+    .card h3 {
+      color: #0ff;
+      margin-bottom: 15px;
+    }
+
+    /* Contato */
+    .contato {
+      padding: 100px 50px;
+      text-align: center;
+      background: #000;
+    }
+    .contato h2 {
+      font-size: 2.5em;
+      color: #0ff;
+      margin-bottom: 30px;
+    }
+    .contato p {
+      color: #ccc;
+      margin-bottom: 40px;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    input, textarea {
+      background: #111;
+      border: 1px solid #0ff3;
+      color: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      outline: none;
+      transition: 0.3s;
+    }
+    input:focus, textarea:focus {
+      border-color: #0ff;
+      box-shadow: 0 0 10px #0ff;
+    }
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+    button {
+      background: #0ff;
+      color: #000;
+      font-weight: bold;
+      border: none;
+      padding: 15px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #0ff;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      color: #888;
+      font-size: 0.9em;
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    [data-anim] {
+      opacity: 0;
+      animation: fadeInUp 1s forwards;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Studio Web Max</h1>
+    <nav>
+      <a href="#hero">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h2>Transforme ideias em <span>negócios digitais</span></h2>
+    <p>Criação de sites, design moderno e soluções digitais sob medida.  
+    Mostre sua marca ao mundo com o poder da web.</p>
+    <a href="#contato" class="btn">Solicitar Orçamento</a>
+  </section>
+
+  <section class="servicos" id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card" data-anim>
+        <h3>Criação de Sites</h3>
+        <p>Sites rápidos, bonitos e responsivos para o seu negócio.</p>
+      </div>
+      <div class="card" data-anim>
+        <h3>Design e Branding</h3>
+        <p>Identidade visual completa: logo, cores, fontes e estilo da sua marca.</p>
+      </div>
+      <div class="card" data-anim>
+        <h3>Marketing Digital</h3>
+        <p>Gestão de redes sociais, tráfego pago e presença online estratégica.</p>
+      </div>
+    </div>
+    <div class="card" data-anim>
+      <h3>CRIAÇÃO DE JOGOS ( ROBLOX STUDIO )</h3>
+      <p>Criação de jogos incríveis feitos na roblox studio</p>
+  </section>
+
+  <section class="contato" id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Preencha o formulário e nossa equipe retornará o mais rápido possível.</p>
+
+    <form action="mailto:cesinhadiscord@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Nome" placeholder="Seu nome" required>
+      <input type="email" name="Email" placeholder="Seu e-mail" required>
+      <textarea name="Mensagem" placeholder="Descreva seu projeto ou dúvida" required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Studio Web Max — Todos os direitos reservados
+  </footer>
+
+  <script>
+    // Animação de entrada dos cards
+    const elementos = document.querySelectorAll("[data-anim]");
+    const aparecer = () => {
+      const gatilho = window.innerHeight * 0.85;
+      elementos.forEach(el => {
+        const topo = el.getBoundingClientRect().top;
+        if (topo < gatilho) el.style.opacity = "1";
+      });
+    };
+    window.addEventListener("scroll", aparecer);
+  </script>
+</body>
+</html>
